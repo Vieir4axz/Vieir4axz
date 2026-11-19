@@ -1,6 +1,6 @@
 ![Hey, I'm Vieira. Welcome to my GitHub page.](assets/header.svg)
 
-<!-- Draft: the tools below are examples. Confirm your tools before publishing. -->
+<!-- Confirmed: VS Code, React, Electron, C#, .NET, PowerShell. Other icons remain from the initial draft and await confirmation. -->
 
 ### 🧰 Toolbox
 
@@ -13,6 +13,10 @@
   <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="32" height="32" /></a>&nbsp;&nbsp;
   <a href="https://react.dev/" title="React"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" width="32" height="32" /></a>&nbsp;&nbsp;
   <a href="https://nodejs.org/" title="Node.js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" width="32" height="32" /></a>&nbsp;&nbsp;
+  <a href="https://www.electronjs.org/" title="Electron"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/electron/electron-original.svg" alt="Electron" width="32" height="32" /></a>&nbsp;&nbsp;
+  <a href="https://dotnet.microsoft.com/en-us/languages/csharp" title="C#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" width="32" height="32" /></a>&nbsp;&nbsp;
+  <a href="https://dotnet.microsoft.com/" title=".NET"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" width="32" height="32" /></a>&nbsp;&nbsp;
+  <a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg" alt="PowerShell" width="32" height="32" /></a>&nbsp;&nbsp;
   <a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="32" height="32" /></a>
 </p>
 
