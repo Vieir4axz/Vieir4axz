@@ -1,18 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="52" viewBox="0 0 800 52" role="img" aria-labelledby="title desc">
-<title id="title">Building and improving software to solve problems and meet real needs.</title>
-<desc id="desc">A repeating typewriter animation: type, pause, erase.</desc>
-<style>
-.reveal{width:0;animation:type 7s steps(70,end) infinite}
-.cursor{animation:move 7s steps(70,end) infinite}
-.blink{animation:blink .8s steps(1) infinite}
-@keyframes type{0%{width:0}32%,75%{width:700px}92%,100%{width:0}}
-@keyframes move{0%{transform:translateX(0)}32%,75%{transform:translateX(700px)}92%,100%{transform:translateX(0)}}
-@keyframes blink{50%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.reveal,.cursor,.blink{animation:none}.reveal{width:700px}.cursor{transform:translateX(700px)}}
-</style>
-<defs><clipPath id="typing"><rect class="reveal" height="52"/></clipPath></defs>
-<g transform="translate(50 0)">
-<text x="0" y="32" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#9bc9fa" textLength="700" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">Building and improving software to solve problems and meet real needs.</text>
-<g class="cursor"><rect class="blink" x="3" y="17" width="2" height="19" fill="#9bc9fa"/></g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="52" viewBox="0 0 800 52" role="img" aria-labelledby="title"><title id="title">Systems analysis, desktop development and automation</title><style>.line{opacity:0;animation:show 13.5s linear infinite;animation-delay:var(--d)}.reveal{width:0;animation:type 13.5s steps(var(--n),end) infinite;animation-delay:var(--d)}.cursor{animation:move 13.5s steps(var(--n),end) infinite;animation-delay:var(--d)}.blink{animation:blink .7s steps(1) infinite}@keyframes show{0%,33.2%{opacity:1}33.3%,100%{opacity:0}}@keyframes type{0%{width:0}12%,25%{width:var(--w)}32%,100%{width:0}}@keyframes move{0%{transform:translateX(0)}12%,25%{transform:translateX(var(--w))}32%,100%{transform:translateX(0)}}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.line,.reveal,.cursor,.blink{animation:none}.line:first-of-type{opacity:1}.reveal{width:var(--w)}.cursor{transform:translateX(var(--w))}}</style>
+<defs><clipPath id='c0'><rect class='reveal' height='52' style='--w:539px;--n:49;--d:0s'/></clipPath></defs><g class='line' style='--w:539px;--n:49;--d:0s'><g transform='translate(130.5 0)'><text y='33' font-family='Consolas,monospace' font-size='18' font-weight='600' fill='#9bc9fa' textLength='539' lengthAdjust='spacingAndGlyphs' clip-path='url(#c0)'>Analyzing systems and turning ideas into software</text><g class='cursor'><rect class='blink' x='3' y='16' width='2' height='21' fill='#9bc9fa'/></g></g></g>
+<defs><clipPath id='c1'><rect class='reveal' height='52' style='--w:572px;--n:52;--d:4.5s'/></clipPath></defs><g class='line' style='--w:572px;--n:52;--d:4.5s'><g transform='translate(114 0)'><text y='33' font-family='Consolas,monospace' font-size='18' font-weight='600' fill='#9bc9fa' textLength='572' lengthAdjust='spacingAndGlyphs' clip-path='url(#c1)'>Building desktop experiences with React and Electron</text><g class='cursor'><rect class='blink' x='3' y='16' width='2' height='21' fill='#9bc9fa'/></g></g></g>
+<defs><clipPath id='c2'><rect class='reveal' height='52' style='--w:473px;--n:43;--d:9s'/></clipPath></defs><g class='line' style='--w:473px;--n:43;--d:9s'><g transform='translate(163.5 0)'><text y='33' font-family='Consolas,monospace' font-size='18' font-weight='600' fill='#9bc9fa' textLength='473' lengthAdjust='spacingAndGlyphs' clip-path='url(#c2)'>Automating everyday tasks with useful tools</text><g class='cursor'><rect class='blink' x='3' y='16' width='2' height='21' fill='#9bc9fa'/></g></g></g>
 </svg>
