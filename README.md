@@ -1,4 +1,4 @@
-## Hi there 👋
+![Hey, I'm Vieir4axz. Welcome to my corner of GitHub.](assets/header.svg)
 
 <!-- Draft: the tools below are examples. Confirm your tools before publishing. -->
 
@@ -14,3 +14,9 @@
 </p>
 
 <sub>Icons by <a href="https://devicon.dev/">Devicon</a> · <a href="https://github.com/devicons/devicon/blob/v2.16.0/LICENSE">MIT License</a>.</sub>
+
+### GitHub Activity
+
+[![GitHub contribution streak for Vieir4axz](https://streak-stats.demolab.com/?user=Vieir4axz&background=0D1117&border=35445B&stroke=35445B&ring=83B9EF&fire=83B9EF&currStreakNum=F0F3F8&sideNums=C6D5E8&currStreakLabel=83B9EF&sideLabels=A7B9D1&dates=95A9C5)](https://github.com/Vieir4axz)
+
+<sub>Stats by <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a> · <a href="https://github.com/DenverCoder1/github-readme-streak-stats/blob/main/LICENSE">MIT License</a>.</sub>
