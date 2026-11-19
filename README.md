@@ -1,4 +1,4 @@
-![Hey, I'm Vieir4axz. Welcome to my corner of GitHub.](assets/header.svg)
+![Hey, I'm Vieira. Welcome to my corner of GitHub.](assets/header.svg)
 
 <!-- Draft: the tools below are examples. Confirm your tools before publishing. -->
 
