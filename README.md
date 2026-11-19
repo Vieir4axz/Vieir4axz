@@ -1,7 +1,7 @@
 ![Hey, I'm Vieira. Welcome to my GitHub page.](assets/header.svg)
 
 <p align="center"><strong>Software Development · Desktop Apps · Tools &amp; Automation</strong></p>
-<p align="center"><img src="assets/typing.svg" alt="Software Development · Desktop Apps · Tools and Automation" width="800" /></p>
+<p align="center"><img src="assets/typing.svg" alt="Building and improving software to solve problems and meet real needs." width="800" /></p>
 
 ---
 
