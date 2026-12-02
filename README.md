@@ -1,12 +1,12 @@
 ![Vieira | Software Developer](assets/header.svg)
 
-<p align="center"><img src="assets/typing.svg" alt="Coding is a skill. Software development puts that skill to work. Deliver and maintain software that works." width="800" /></p>
+<p align="center"><img src="assets/typing.svg" alt="Systems integration, testing and release automation" width="800" /></p>
 
 ---
 
 <!-- Confirmed: VS Code, React, Electron, C#, PowerShell. Other icons remain from the initial draft and await confirmation. -->
 
-<p align="center"><img src="assets/focus.svg" alt="Focus: Software Design, Reliability and Automation" width="720" /></p>
+<p align="center"><img src="assets/focus.svg" alt="Focus: Systems Integration, Testing and Automation" width="720" /></p>
 
 <h3 align="center">Toolbox</h3>
 
@@ -30,7 +30,3 @@
 <h3 align="center">GitHub Activity</h3>
 
 <p align="center"><a href="https://github.com/Vieir4axz"><img src="https://streak-stats.demolab.com/?user=Vieir4axz&background=0D1117&border=35445B&stroke=35445B&ring=83B9EF&fire=83B9EF&currStreakNum=F0F3F8&sideNums=C6D5E8&currStreakLabel=83B9EF&sideLabels=A7B9D1&dates=95A9C5" alt="GitHub contribution streak for Vieir4axz" /></a></p>
-
-<p align="center"><sub>Stats by <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a> · <a href="https://github.com/DenverCoder1/github-readme-streak-stats/blob/main/LICENSE">MIT License</a>.</sub></p>
-<p align="center"><a href="https://github.com/Vieir4axz?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vieir4axz&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D1117&amp;title_color=9BC9FA&amp;text_color=C6D5E8&amp;border_color=35445B&amp;custom_title=Most%20Used%20Languages" alt="Most used languages across Vieir4axz's public repositories" /></a></p>
-<p align="center"><sub>Language stats by <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a> · <a href="https://github.com/stats-organization/github-stats-extended/blob/master/LICENSE">MIT License</a>.</sub></p>

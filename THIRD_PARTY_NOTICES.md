@@ -27,3 +27,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## GitHub Readme Streak Stats
+
+The activity card is provided by [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats), distributed under the [MIT License](https://github.com/DenverCoder1/github-readme-streak-stats/blob/main/LICENSE).

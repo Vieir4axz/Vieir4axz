@@ -7,15 +7,11 @@
     <clipPath id="frame"><rect x="1" y="1" width="958" height="198" rx="14"/></clipPath>
   </defs>
   <style>
-    .mono{font-family:Consolas,'Liberation Mono',monospace}
-    .letter{animation:reveal .01s step-end both}
-    .v{animation-delay:1.5s}.i{animation-delay:1.75s}.e{animation-delay:2s}.r{animation-delay:2.25s}.a{animation-delay:2.5s}.period{animation-delay:2.75s}
-    @keyframes reveal{from{opacity:0}to{opacity:1}}
-    .caret{animation:travel 1.5s 1.25s step-end both}
-    @keyframes travel{0%{transform:translateX(0)}16.6667%{transform:translateX(27px)}33.3333%{transform:translateX(54px)}50%{transform:translateX(81px)}66.6667%{transform:translateX(108px)}83.3333%{transform:translateX(135px)}100%{transform:translateX(162px)}}
-    .blink{animation:blink 1s 2.76s steps(1) infinite}
-    @keyframes blink{50%{opacity:0}}
-    @media(prefers-reduced-motion:reduce){.letter,.caret,.blink{animation:none}.caret{transform:translateX(162px)}}
+    .mono { font-family: Consolas, 'Liberation Mono', monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .animated-name { display: none; }
+      .static-name { display: inline; }
+    }
   </style>
   <g clip-path="url(#frame)">
     <rect width="960" height="200" fill="url(#bg)"/>
@@ -26,10 +22,23 @@
   <rect x="1" y="1" width="958" height="198" rx="14" fill="none" stroke="#2b3c54"/>
   <path d="M35 39H51M35 39V55" fill="none" stroke="#83b9ef" stroke-width="2"/>
   <text x="63" y="43" class="mono" font-size="11" letter-spacing="2" fill="#a4b9d3">PERSONAL / PROFILE</text>
-  <g class="mono" font-size="44" font-weight="700" fill="#f0f4fa">
-    <text x="37" y="109" fill="#9bc9fa"><tspan class="letter v">V</tspan><tspan class="letter i">i</tspan><tspan class="letter e">e</tspan><tspan class="letter r">i</tspan><tspan class="letter a">r</tspan><tspan class="letter period">a</tspan></text>
+  <g class="mono" font-size="44" font-weight="700" fill="#9bc9fa">
+    <g class="animated-name">
+      <defs>
+        <clipPath id="name-reveal">
+          <rect x="37" y="65" width="160" height="58">
+            <animate attributeName="width" values="0;0;26;52;78;104;130;160" keyTimes="0;.5;.54;.63;.72;.81;.9;1" calcMode="discrete" dur="2.75s" fill="freeze"/>
+          </rect>
+        </clipPath>
+      </defs>
+      <text x="37" y="109" textLength="156" lengthAdjust="spacingAndGlyphs" clip-path="url(#name-reveal)">Vieira</text>
+      <rect x="202" y="75" width="3" height="40">
+        <animate attributeName="x" values="37;37;64;90;116;142;168;202" keyTimes="0;.5;.54;.63;.72;.81;.9;1" calcMode="discrete" dur="2.75s" fill="freeze"/>
+        <animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" begin="2.75s" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text class="static-name" display="none" x="37" y="109">Vieira</text>
   </g>
-  <g class="caret"><rect class="blink" x="38" y="75" width="3" height="40" fill="#9bc9fa"/></g>
   <text x="37" y="149" class="mono" font-size="15" fill="#a7b9d1">Software Developer</text>
   <text x="922" y="176" text-anchor="end" class="mono" font-size="11" fill="#819bbd">github.com/Vieir4axz</text>
 </svg>
