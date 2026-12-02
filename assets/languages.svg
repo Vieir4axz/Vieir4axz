@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="105" viewBox="0 0 460 105" role="img" aria-labelledby="title">
-  <title id="title">Most Used Languages. Awaiting the first update.</title>
-  <rect x=".5" y=".5" width="459" height="104" rx="10" fill="#0d1117" stroke="#35445b"/>
-  <g font-family="system-ui, sans-serif">
-    <text x="24" y="36" fill="#9bc9fa" font-size="19" font-weight="700">Most Used Languages</text>
-    <text x="24" y="70" fill="#c6d5e8" font-size="14">Awaiting the first update.</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="157" viewBox="0 0 460 157" role="img" aria-labelledby="title">
+  <title id="title">Most Used Languages by GitHub-classified code bytes</title>
+  <rect x=".5" y=".5" width="459" height="156" rx="10" fill="#0d1117" stroke="#35445b"/>
+  <text x="24" y="34" fill="#9bc9fa" font-family="system-ui, sans-serif" font-size="19" font-weight="700">Most Used Languages</text>
+  <defs><clipPath id="bar"><rect x="24" y="53" width="412" height="8" rx="4"/></clipPath></defs>
+  <g clip-path="url(#bar)"><rect x="24" y="53" width="339.04294801963556" height="8" fill="#83b9ef"/><rect x="363.04294801963556" y="53" width="37.63991661623294" height="8" fill="#a89be9"/><rect x="400.6828646358685" y="53" width="13.81035303611055" height="8" fill="#74c9b3"/><rect x="414.49321767197904" y="53" width="12.572496805863763" height="8" fill="#e6bb78"/><rect x="427.0657144778428" y="53" width="6.403163203550535" height="8" fill="#e68d9e"/><rect x="433.46887768139334" y="53" width="2.531122318606684" height="8" fill="#9aacc4"/></g>
+  <g fill="#c6d5e8" font-family="system-ui, sans-serif" font-size="13"><circle cx="28" cy="82" r="4" fill="#83b9ef"/><text x="39" y="86">C# 82.3%</text><circle cx="236" cy="82" r="4" fill="#a89be9"/><text x="247" y="86">Python 9.1%</text><circle cx="28" cy="105" r="4" fill="#74c9b3"/><text x="39" y="109">PowerShell 3.4%</text><circle cx="236" cy="105" r="4" fill="#e6bb78"/><text x="247" y="109">JavaScript 3.1%</text><circle cx="28" cy="128" r="4" fill="#e68d9e"/><text x="39" y="132">CSS 1.6%</text><circle cx="236" cy="128" r="4" fill="#9aacc4"/><text x="247" y="132">Other 0.6%</text></g>
 </svg>
