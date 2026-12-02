@@ -1,6 +1,6 @@
 ![Vieira | Software Developer](assets/header.svg)
 
-<p align="center"><img src="assets/typing.svg" alt="Building practical Windows apps, simplifying everyday workflows and automating repetitive tasks" width="800" /></p>
+<p align="center"><img src="assets/typing.svg" alt="Coding is a skill. Software development puts that skill to work. Deliver and maintain software that works." width="800" /></p>
 
 ---
 
