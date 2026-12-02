@@ -1,13 +1,12 @@
-![Hey, I'm Vieira. Welcome to my GitHub page.](assets/header.svg)
+![Vieira | Software Developer](assets/header.svg)
 
-<p align="center"><strong>Systems Analysis · Software Development · Tools &amp; Automation</strong></p>
-<p align="center"><img src="assets/typing.svg" alt="Systems analysis, desktop development and automation" width="800" /></p>
+<p align="center"><img src="assets/typing.svg" alt="Building practical Windows apps, simplifying everyday workflows and automating repetitive tasks" width="800" /></p>
 
 ---
 
 <!-- Confirmed: VS Code, React, Electron, C#, PowerShell. Other icons remain from the initial draft and await confirmation. -->
 
-<p align="center"><img src="assets/focus.svg" alt="Focus: Systems Analysis, Desktop Development, Tools and Automation, Problem Solving" width="960" /></p>
+<p align="center"><img src="assets/focus.svg" alt="Focus: Windows Apps, Workflow Tools and Automation" width="960" /></p>
 
 <h3 align="center">01 / Toolbox</h3>
 
