@@ -1,17 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="82" viewBox="0 0 720 82" role="img" aria-labelledby="title">
-  <title id="title">Focus: Windows Apps, Workflow Tools and Automation</title>
-  <g font-family="Consolas, monospace" fill="#dce7f5" font-weight="600">
-    <text x="12" y="20" font-size="16">~/focus</text>
-    <g fill="#101923" stroke="#2b3c50">
-      <path d="M12 34H223L233 44V71H12Z"/>
-      <path d="M250 34H461L471 44V71H250Z"/>
-      <path d="M488 34H698L708 44V71H488Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="108" viewBox="0 0 720 108" role="img" aria-labelledby="title">
+  <title id="title">Focus: Software Design, Reliability and Automation</title>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#1b2028"/>
+      <stop offset="1" stop-color="#10141b"/>
+    </linearGradient>
+    <pattern id="carbon" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0h4v4H0zM4 4h4v4H4z" fill="#a1b5cb" opacity=".045"/>
+      <path d="M0 3h4v1H0zM4 7h4v1H4z" fill="#000" opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="718" height="106" rx="12" fill="url(#panel)" stroke="#303a47"/>
+  <rect x="2" y="2" width="716" height="104" rx="11" fill="url(#carbon)"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="22" y="32" font-size="16" font-weight="700" fill="#a5c8ee">~/focus</text>
+    <g fill="#121820" stroke="#35414e">
+      <rect x="22" y="47" width="214" height="40" rx="7"/>
+      <rect x="253" y="47" width="214" height="40" rx="7"/>
+      <rect x="484" y="47" width="214" height="40" rx="7"/>
     </g>
-    <path d="M12 35V70M250 35V70M488 35V70" stroke="#83b9ef" stroke-width="3"/>
-    <g text-anchor="middle" font-size="15">
-      <text x="123" y="57">Windows Apps</text>
-      <text x="361" y="57">Workflow Tools</text>
-      <text x="598" y="57">Automation</text>
+    <path d="M30 59v16m231-16v16m231-16v16" stroke="#7ea9d6" stroke-width="2"/>
+    <g text-anchor="middle" font-size="16" font-weight="600" fill="#e2e9f2">
+      <text x="129" y="73">Software Design</text>
+      <text x="360" y="73">Reliability</text>
+      <text x="591" y="73">Automation</text>
     </g>
   </g>
 </svg>

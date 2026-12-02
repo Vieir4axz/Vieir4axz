@@ -9,11 +9,11 @@
   <style>
     .mono{font-family:Consolas,'Liberation Mono',monospace}
     .letter{animation:reveal .01s step-end both}
-    .v{animation-delay:.4s}.i{animation-delay:.6s}.e{animation-delay:.8s}.r{animation-delay:1s}.a{animation-delay:1.2s}.period{animation-delay:1.4s}
+    .v{animation-delay:1.5s}.i{animation-delay:1.75s}.e{animation-delay:2s}.r{animation-delay:2.25s}.a{animation-delay:2.5s}.period{animation-delay:2.75s}
     @keyframes reveal{from{opacity:0}to{opacity:1}}
-    .caret{animation:travel 1.4s step-end forwards}
-    @keyframes travel{0%{transform:translateX(0)}28.57%{transform:translateX(27px)}42.85%{transform:translateX(54px)}57.14%{transform:translateX(81px)}71.42%{transform:translateX(108px)}85.71%{transform:translateX(135px)}100%{transform:translateX(162px)}}
-    .blink{animation:blink 1s steps(1) infinite}
+    .caret{animation:travel 1.5s 1.25s step-end both}
+    @keyframes travel{0%{transform:translateX(0)}16.6667%{transform:translateX(27px)}33.3333%{transform:translateX(54px)}50%{transform:translateX(81px)}66.6667%{transform:translateX(108px)}83.3333%{transform:translateX(135px)}100%{transform:translateX(162px)}}
+    .blink{animation:blink 1s 2.76s steps(1) infinite}
     @keyframes blink{50%{opacity:0}}
     @media(prefers-reduced-motion:reduce){.letter,.caret,.blink{animation:none}.caret{transform:translateX(162px)}}
   </style>
