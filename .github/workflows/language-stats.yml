@@ -23,6 +23,7 @@ jobs:
       - name: Generate aggregate language card
         env:
           LANGUAGE_STATS_TOKEN: ${{ secrets.LANGUAGE_STATS_TOKEN }}
+          LANGUAGE_STATS_REPOSITORIES: ${{ secrets.LANGUAGE_STATS_REPOSITORIES }}
         run: node scripts/update-languages.mjs
       - name: Commit updated card
         run: |

@@ -36,6 +36,25 @@ export function renderCard(totals) {
 </svg>\n`;
 }
 
+export async function collectLanguages(owner, profileRepo, selection, readApi) {
+  const names = [...new Set((selection ?? '').split(/[\s,]+/).filter(Boolean).map((name) => name.toLowerCase()))];
+  if (names.length !== 3 || names.some((name) => !/^[a-z0-9_.-]+$/.test(name) ||
+      name === '.' || name === '..' || `${owner}/${name}`.toLowerCase() === profileRepo.toLowerCase())) {
+    throw new Error('Set LANGUAGE_STATS_REPOSITORIES to three distinct project repository names.');
+  }
+
+  const totals = new Map();
+  for (const name of names) {
+    const stats = await readApi(`/repos/${encodeURIComponent(owner)}/${encodeURIComponent(name)}/languages`);
+    for (const [language, bytes] of Object.entries(stats)) {
+      if (Number.isSafeInteger(bytes) && bytes > 0) {
+        totals.set(language, (totals.get(language) || 0) + bytes);
+      }
+    }
+  }
+  return totals;
+}
+
 async function updateCard() {
   const { LANGUAGE_STATS_TOKEN: token, GITHUB_REPOSITORY_OWNER: owner, GITHUB_REPOSITORY: profileRepo } = process.env;
   if (!token || !owner || !profileRepo) throw new Error('Configure the LANGUAGE_STATS_TOKEN repository secret and run in GitHub Actions.');
@@ -54,19 +73,7 @@ async function updateCard() {
     return response.json();
   }
 
-  const totals = new Map();
-  for (let page = 1; ; page++) {
-    const repos = await readApi(`/user/repos?affiliation=owner&per_page=100&page=${page}`);
-    for (const repo of repos) {
-      if (repo.owner.login.toLowerCase() !== owner.toLowerCase() ||
-          repo.full_name.toLowerCase() === profileRepo.toLowerCase() || repo.fork) continue;
-      const stats = await readApi(`/repos/${encodeURIComponent(repo.owner.login)}/${encodeURIComponent(repo.name)}/languages`);
-      for (const [name, bytes] of Object.entries(stats)) {
-        if (Number.isSafeInteger(bytes) && bytes > 0) totals.set(name, (totals.get(name) || 0) + bytes);
-      }
-    }
-    if (repos.length < 100) break;
-  }
+  const totals = await collectLanguages(owner, profileRepo, process.env.LANGUAGE_STATS_REPOSITORIES, readApi);
   await writeFile('assets/languages.svg', renderCard(totals));
 }
 
