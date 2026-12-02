@@ -30,3 +30,5 @@
 <h3 align="center">GitHub Activity</h3>
 
 <p align="center"><a href="https://github.com/Vieir4axz"><img src="https://streak-stats.demolab.com/?user=Vieir4axz&background=0D1117&border=35445B&stroke=35445B&ring=83B9EF&fire=83B9EF&currStreakNum=F0F3F8&sideNums=C6D5E8&currStreakLabel=83B9EF&sideLabels=A7B9D1&dates=95A9C5" alt="GitHub contribution streak for Vieir4axz" /></a></p>
+
+<p align="center"><img src="assets/languages.svg" alt="Most Used Languages by volume of code" /></p>

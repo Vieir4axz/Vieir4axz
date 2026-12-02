@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="105" viewBox="0 0 460 105" role="img" aria-labelledby="title">
+  <title id="title">Most Used Languages. Awaiting the first update.</title>
+  <rect x=".5" y=".5" width="459" height="104" rx="10" fill="#0d1117" stroke="#35445b"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="24" y="36" fill="#9bc9fa" font-size="19" font-weight="700">Most Used Languages</text>
+    <text x="24" y="70" fill="#c6d5e8" font-size="14">Awaiting the first update.</text>
+  </g>
+</svg>
