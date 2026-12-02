@@ -18,6 +18,7 @@
   <kbd><a href="https://www.electronjs.org/" title="Electron"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/electron/electron-original.svg" alt="Electron" width="32" height="32" /></a></kbd>
   <kbd><a href="https://www.python.org/" title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" width="32" height="32" /></a></kbd>
   <kbd><a href="https://dotnet.microsoft.com/en-us/languages/csharp" title="C#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" width="32" height="32" /></a></kbd>
+  <kbd><a href="https://learn.microsoft.com/dotnet/desktop/wpf/" title="WPF"><img src="assets/wpf.svg" alt="WPF" width="32" height="32" /></a></kbd>
   <kbd><a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg" alt="PowerShell" width="32" height="32" /></a></kbd>
   <kbd><a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="32" height="32" /></a></kbd>
   <kbd><a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="32" height="32" /></a></kbd>
