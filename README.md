@@ -6,7 +6,7 @@
 
 <!-- Confirmed: VS Code, React, Electron, C#, PowerShell. Other icons remain from the initial draft and await confirmation. -->
 
-<p align="center"><img src="assets/focus.svg" alt="Focus: Systems Integration, Testing and Automation" width="720" /></p>
+<p align="center"><img src="assets/focus.svg" alt="Focus: Systems Integration and Build &amp; Release Automation" width="720" /></p>
 
 <h3 align="center">Toolbox</h3>
 
@@ -19,9 +19,11 @@
   <kbd><a href="https://www.python.org/" title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" width="32" height="32" /></a></kbd>
   <kbd><a href="https://dotnet.microsoft.com/en-us/languages/csharp" title="C#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" width="32" height="32" /></a></kbd>
   <kbd><a href="https://learn.microsoft.com/dotnet/desktop/wpf/" title="WPF"><img src="assets/wpf.svg" alt="WPF" width="32" height="32" /></a></kbd>
+  <kbd><a href="https://learn.microsoft.com/aspnet/core/" title="ASP.NET Core"><img src="assets/aspnet-core.svg" alt="ASP.NET Core" width="32" height="32" /></a></kbd>
   <kbd><a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg" alt="PowerShell" width="32" height="32" /></a></kbd>
   <kbd><a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="32" height="32" /></a></kbd>
   <kbd><a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="32" height="32" /></a></kbd>
+  <kbd><a href="https://docs.github.com/actions" title="GitHub Actions"><img src="assets/github-actions.svg" alt="GitHub Actions" width="32" height="32" /></a></kbd>
 </p>
 
 <!-- Devicon icon credits and MIT license are preserved in THIRD_PARTY_NOTICES.md. -->

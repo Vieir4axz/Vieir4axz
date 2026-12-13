@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="108" viewBox="0 0 720 108" role="img" aria-labelledby="title">
-  <title id="title">Focus: Systems Integration, Testing and Automation</title>
+  <title id="title">Focus: Systems Integration and Build &amp; Release Automation</title>
   <defs>
     <linearGradient id="panel" x2="0" y2="1">
       <stop stop-color="#1b2028"/>
@@ -15,15 +15,13 @@
   <g font-family="Consolas, 'Liberation Mono', monospace">
     <text x="22" y="32" font-size="16" font-weight="700" fill="#a5c8ee">~/focus</text>
     <g fill="#121820" stroke="#35414e">
-      <rect x="22" y="47" width="214" height="40" rx="7"/>
-      <rect x="253" y="47" width="214" height="40" rx="7"/>
-      <rect x="484" y="47" width="214" height="40" rx="7"/>
+      <rect x="22" y="47" width="328" height="40" rx="7"/>
+      <rect x="370" y="47" width="328" height="40" rx="7"/>
     </g>
-    <path d="M30 59v16m231-16v16m231-16v16" stroke="#7ea9d6" stroke-width="2"/>
+    <path d="M30 59v16m348-16v16" stroke="#7ea9d6" stroke-width="2"/>
     <g text-anchor="middle" font-size="16" font-weight="600" fill="#e2e9f2">
-      <text x="129" y="73">Systems Integration</text>
-      <text x="360" y="73">Testing</text>
-      <text x="591" y="73">Automation</text>
+      <text x="186" y="73">Systems Integration</text>
+      <text x="534" y="73">Build &amp; Release Automation</text>
     </g>
   </g>
 </svg>
